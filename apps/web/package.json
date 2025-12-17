@@ -48,7 +48,7 @@
     "mobx": "catalog:",
     "mobx-react": "catalog:",
     "mobx-utils": "catalog:",
-    "next": "catalog:",
+    "next": "15.5.8",
     "next-themes": "^0.2.1",
     "posthog-js": "^1.131.3",
     "react": "catalog:",

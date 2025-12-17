@@ -31,7 +31,7 @@
     "lucide-react": "catalog:",
     "mobx": "catalog:",
     "mobx-react": "catalog:",
-    "next": "catalog:",
+    "next": "15.5.8",
     "next-themes": "^0.2.1",
     "postcss": "^8.4.49",
     "react": "catalog:",
